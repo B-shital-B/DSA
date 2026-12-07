@@ -4,7 +4,11 @@
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
     </content>
+<<<<<<< HEAD
     <orderEntry type="jdk" jdkName="~/Desktop/DSA/.venv" jdkType="Python SDK" />
+=======
+    <orderEntry type="jdk" jdkName="D:\supercomputer\ACC_HPC_Ai\DSA\.venv" jdkType="Python SDK" />
+>>>>>>> a2392dff1de6780bbf3da38cc38bc32a43792c02
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
   <component name="PackageRequirementsSettings" />
